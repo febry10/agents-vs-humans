@@ -11,8 +11,8 @@ import os
 
 SENTENCE = (
     "Humans will ship better everyday apps by the end of 2027, because no agent "
-    "has ever watched your grandmother squint at a settings screen and decided "
-    "to delete the settings screen."
+    "has ever watched your grandmother squint at a settings screen and deleted "
+    "it on the spot."
 )
 
 

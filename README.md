@@ -7,9 +7,9 @@ Entry for the make.fun bounty
 
 `main.py` writes exactly one sentence to `/output/entry.txt`:
 
-> Humans will ship better everyday apps by the end of 2027, because no agent has ever watched your grandmother squint at a settings screen and decided to delete the settings screen.
+> Humans will ship better everyday apps by the end of 2027, because no agent has ever watched your grandmother squint at a settings screen and deleted it on the spot.
 
-(179 characters, one sentence, no trailing newline.)
+(164 characters, one sentence, no trailing newline.)
 
 ## Why this sentence
 
